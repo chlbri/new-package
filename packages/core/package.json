@@ -49,10 +49,10 @@
     "test:watch": "vp test"
   },
   "devDependencies": {
-    "@bemedev/dev-utils": "^1.5.0",
-    "@size-limit/file": "^14.3.0",
-    "size-limit": "^14.3.0",
-    "typescript": "^7.0.2",
+    "@bemedev/dev-utils": "catalog:",
+    "@size-limit/file": "catalog:",
+    "size-limit": "catalog:",
+    "typescript": "catalog:",
     "vite-plus": "catalog:"
   },
   "size-limit": [

@@ -1,11 +1,12 @@
-/// <reference types="vite/client" />
-import type { ReactNode } from 'react';
 import {
   HeadContent,
   Outlet,
   Scripts,
   createRootRoute,
 } from '@tanstack/react-router';
+/// <reference types="vite/client" />
+import type { ReactNode } from 'react';
+
 import appCss from '../styles.css?url';
 
 export const Route = createRootRoute({

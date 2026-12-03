@@ -1,4 +1,4 @@
-import { createMachine, interpret, typings } from '@bemedev/app';
+import { createMachine, interpret, type } from '@bemedev/app';
 
 export const counterMachine = createMachine(
   {
@@ -16,8 +16,8 @@ export const counterMachine = createMachine(
     },
   },
   {
-    context: typings.context({ count: 'number' }),
-    eventsMap: typings.eventsMap({
+    context: type({ count: 'number' }),
+    eventsMap: type({
       START: 'undefined',
       STOP: 'undefined',
       INCREMENT: 'undefined',

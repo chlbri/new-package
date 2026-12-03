@@ -1,4 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
+
 import { DebouncedSearch } from '../components/DebouncedSearch';
 import { MachineCounter } from '../components/MachineCounter';
 

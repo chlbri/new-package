@@ -1,4 +1,4 @@
-import { defineConfig, defaultExclude } from 'vite-plus';
+import { defaultExclude, defineConfig } from 'vite-plus';
 
 const common_ignore = [
   '**/publish',
@@ -16,6 +16,10 @@ const common_ignore = [
   '**/.output/**',
   '**/.nitro/**',
   '**/.tanstack/**',
+  '.agents/**',
+  '**/*.mjs',
+  '**/*.js',
+  '**/*.cjs',
   '**/lib/**',
   '**/dist/**',
   '**/libs/bemedev/*',
@@ -30,6 +34,7 @@ export default defineConfig({
     bracketSameLine: false,
     endOfLine: 'lf',
     htmlWhitespaceSensitivity: 'css',
+    sortImports: true,
     jsxSingleQuote: true,
     objectWrap: 'collapse',
     printWidth: 85,
@@ -43,7 +48,16 @@ export default defineConfig({
     trailingComma: 'all',
     useTabs: false,
     vueIndentScriptAndStyle: true,
-    ignorePatterns: common_ignore,
+    ignorePatterns: [
+      'node_modules',
+      'publish',
+      'publish_npm',
+      'lib',
+      '**/routeTree.gen.ts',
+      '**/.output/**',
+      '**/.nitro/**',
+      '**/.tanstack/**',
+    ],
   },
 
   lint: {
@@ -175,6 +189,8 @@ export default defineConfig({
             '**/vitest.setup.ts',
             '**/vite.config.ts',
             'packages/__tests__/*/src/**/*.ts',
+            'apps/*/src/**/*.ts',
+            'apps/*/vite.config.ts',
             ...common_ignore_reverse,
           ],
 
@@ -185,7 +201,15 @@ export default defineConfig({
 
       size: {
         command: 'size-limit --silent',
-        cache: { input: ['.size-limit.ts', 'packages/*/lib/**'], output: [] },
+        cache: {
+          input: [
+            '.size-limit.ts',
+            'packages/*/lib/**',
+            'packages/utils/*/lib/**',
+            'packages/plugins/*/lib/**',
+          ],
+          output: [],
+        },
       },
 
       lint: {
@@ -195,7 +219,7 @@ export default defineConfig({
           input: [
             'vite.config.ts',
             'packages/**/src/**',
-            'apps/*/**',
+            'apps/*/src/**',
             ...common_ignore_reverse,
           ],
 
@@ -213,15 +237,12 @@ export default defineConfig({
     typecheck: { enabled: true, ignoreSourceErrors: false },
     env: { NODE_ENV: 'test' },
     clearMocks: false,
-    globalSetup: ['vitest.setup.ts'],
+    globalSetup: ['./vitest.setup.ts'],
 
     coverage: {
       enabled: true,
       reportsDirectory: '.coverage',
-      // Use the official v8 provider through the custom-provider slot so
-      // vite-plus skips its own provider/runner version check.
-      provider: 'custom',
-      customProviderModule: '@vitest/coverage-v8',
+      provider: 'v8',
       exclude: [
         ...defaultExclude,
         '**/types.ts',
@@ -244,6 +265,10 @@ export default defineConfig({
       ],
     },
 
-    projects: ['packages/__tests__/project1'],
+    projects: [
+      'packages/__tests__/project1/vite.config.ts',
+      'packages/core/vite.config.ts',
+      'apps/tan-react/vite.config.ts',
+    ],
   },
 });
