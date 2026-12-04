@@ -13,7 +13,7 @@ files.
 ## Usage
 
 ```bash
-node .github/skills/check_spacing/check_spacing.mjs <path/to/file.test.ts>
+node .agents/skills/check-spacing/check_spacing.mjs <path/to/file.test.ts>
 ```
 
 ## Rules enforced
@@ -44,7 +44,7 @@ VIOLATION L12→L15: gap=2 expected=1 (multi → single)
 
 Run this after editing or reorganising any `*.test.ts` file to ensure blank-line
 spacing between tests conforms to the project conventions (see
-`.github/instructions/organize-tests.instructions.md` § 3).
+`.agents/instructions/organize-tests.instructions.md` § 3).
 
 Fix every reported violation, then re-run until the output is
 `No spacing violations found.`
