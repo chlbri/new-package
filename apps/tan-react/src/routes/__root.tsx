@@ -39,7 +39,7 @@ function RootDocument({ children }: Readonly<{ children: ReactNode }>) {
         <HeadContent />
       </head>
       <body>
-        <main className='container'>{children}</main>
+        <main className='mx-auto max-w-2xl px-6 py-12'>{children}</main>
         <Scripts />
       </body>
     </html>
