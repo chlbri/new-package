@@ -270,6 +270,8 @@ catalogs:
 
 overrides:
   typescript: 6.0.3
+  vite:peer: '*'
+  vitest:peer: '*'
 
 importers:
 
@@ -545,7 +547,7 @@ packages:
     hasBin: true
     peerDependencies:
       rolldown: ^1.3.2
-      vitest: 5.1.0
+      vitest: '*'
 
   '@bemedev/scheduler@1.2.1':
     resolution: {integrity: sha512-iv6KMz+5c9KfO7L3G4z3xI2jQHxnPocXhINf+kP0FemZmgoZJczjbkF1+R8Zc/QsnhnpOSeoaWrV6rhlZ9o/GA==}
@@ -1613,7 +1615,7 @@ packages:
   '@tailwindcss/vite@4.3.5':
     resolution: {integrity: sha512-BCNiY0a1ZjdOHVqw7kyb7U72BwfMF3dfUuN+tQsLWky/J5JOI/r7abibglXfygrZhVO/3u3V+E25kkKTeMkXaQ==}
     peerDependencies:
-      vite: ^5.2.0 || ^6 || ^7 || ^8
+      vite: '*'
 
   '@tanstack/devtools-event-client@0.5.1':
     resolution: {integrity: sha512-MiBx6Ybr65MFatCnk8IJzhGxd4hvsvEap4aT0gXOC274rV4hm0UPNHxznB5KGYtu84aXrIAsJEBElqzdPe+eeg==}
@@ -1680,7 +1682,7 @@ packages:
       '@vitejs/plugin-rsc': '*'
       react: '>=18.0.0 || >=19.0.0'
       react-dom: '>=18.0.0 || >=19.0.0'
-      vite: '>=8.0.0'
+      vite: '*'
     peerDependenciesMeta:
       '@rsbuild/core':
         optional: true
@@ -1713,7 +1715,7 @@ packages:
     peerDependencies:
       '@rsbuild/core': '>=1.0.2 || ^2.0.0'
       '@tanstack/react-router': ^1.171.0
-      vite: '>=6.0.0'
+      vite: '*'
       vite-plugin-solid: ^2.11.10 || ^3.0.0-0
       webpack: '>=5.92.0'
     peerDependenciesMeta:
@@ -1745,7 +1747,7 @@ packages:
     engines: {node: '>=22.12.0'}
     peerDependencies:
       '@rsbuild/core': ^2.0.5
-      vite: '>=8.0.0'
+      vite: '*'
     peerDependenciesMeta:
       '@rsbuild/core':
         optional: true
@@ -1863,7 +1865,7 @@ packages:
       '@rolldown/plugin-babel': ^0.1.7 || ^0.2.0 || ^0.3.0
       babel-plugin-react-compiler: ^1.0.0
       oxc-transform-react: '>=0.152.0 <0.157.0'
-      vite: ^8.0.0
+      vite: '*'
     peerDependenciesMeta:
       '@rolldown/plugin-babel':
         optional: true
@@ -1875,18 +1877,18 @@ packages:
   '@vitest/browser-preview@5.1.2':
     resolution: {integrity: sha512-yWYlm5Km1n/0k/NBy9tYO+XP6gqEIGzgcozaQUb2VI5CXFQVFVkmUNbXTgYeDHTn1Wmpry7WGuFJP55ZrvjymA==}
     peerDependencies:
-      vitest: 5.1.2
+      vitest: '*'
 
   '@vitest/browser@5.1.2':
     resolution: {integrity: sha512-UvTlIB4osaz0vknd6wLEs8EOC2HVQ2XdzN8FFzXQTHfOpzEjWYMHtSYQpLstJkipMrr+XoqJyys44J9TgFNiXA==}
     peerDependencies:
-      vitest: 5.1.2
+      vitest: '*'
 
   '@vitest/coverage-v8@5.1.2':
     resolution: {integrity: sha512-VG0JLv0T4kr1fR6QAfe8PTou+Frc4t0u4j+oKgDH3djJpFawzBfGyX14/z56NXoCTNem3OEphzCJhc4DkE62xQ==}
     peerDependencies:
       '@vitest/browser': 5.1.2
-      vitest: 5.1.2
+      vitest: '*'
     peerDependenciesMeta:
       '@vitest/browser':
         optional: true
@@ -1903,7 +1905,7 @@ packages:
     resolution: {integrity: sha512-UGc97wUIy0Ji2+9GxzHEJiOhiwkaukgE7VYcUNnjpX3sWnwQ8XogmNXX4WyOukxYgKb8Nh2XFa7KId0ZjpmVhQ==}
     peerDependencies:
       msw: ^2.4.9 || ^3.0.0
-      vite: ^6.0.0 || ^7.0.0 || ^8.0.0
+      vite: '*'
     peerDependenciesMeta:
       msw:
         optional: true
@@ -1922,7 +1924,7 @@ packages:
   '@vitest/ui@5.1.2':
     resolution: {integrity: sha512-BLWlcNBuk8vb8RyJYU3ccizWsCRjB5vcuIKMSLK46ClZOR0d1z6PyyfmJ6bJHgWdJSDHTUjCIncni0Tlp2bkhw==}
     peerDependencies:
-      vitest: 5.1.2
+      vitest: '*'
 
   '@vitest/utils@5.1.2':
     resolution: {integrity: sha512-SledZ6XVTrtJlEs3ecDbuFWddjmc4QFCs1biOOaLjZGn6EHRwZuTJxgRN8KjHEb6a79XRIEdH9BtbFFXVelQKQ==}
@@ -2767,7 +2769,7 @@ packages:
     engines: {node: '>= 24'}
     peerDependencies:
       rollup: ^4.0.0
-      vite: '>=5.0.0'
+      vite: '*'
     peerDependenciesMeta:
       rollup:
         optional: true
@@ -3047,7 +3049,7 @@ packages:
   vitefu@1.1.4:
     resolution: {integrity: sha512-qbEIDswfXH3x3IYRMScl/bf1AVW0dn7Z8qkr7g7nohkusfuC7tcFa7t5EoTOz60AunosLM9sDrDjHxsX+Up+CQ==}
     peerDependencies:
-      vite: ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
+      vite: '*'
     peerDependenciesMeta:
       vite:
         optional: true
@@ -3068,7 +3070,7 @@ packages:
       '@vitest/ui': 5.1.2
       happy-dom: '*'
       jsdom: '*'
-      vite: ^6.4.0 || ^7.0.0 || ^8.0.0
+      vite: '*'
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
