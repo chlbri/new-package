@@ -36,7 +36,7 @@ overrides:
 
 catalog:
   # Bemedev packages
-  '@bemedev/app': ^4.1.6
+  '@bemedev/app': ^4.5.1
   '@bemedev/better-promise': '^0.1.1'
   '@bemedev/better-set': '^0.2.1'
   '@bemedev/boolean-recursive': '^0.0.3'
@@ -56,15 +56,15 @@ catalog:
   # Types
   '@types/clone-deep': '^4.0.4'
   '@types/node': ^26.6.12
-  '@types/react': '^19.3.3'
+  '@types/react': ^19.3.4
   '@types/react-dom': '^19.3.0'
 
   # Build, lint and test tooling
   '@size-limit/file': '^14.3.0'
   '@vitest/coverage-v8': 5.1.2
   '@vitest/ui': 5.1.2
-  glob: ^15.0.3
-  globals: ^17.15.0
+  glob: ^15.0.20
+  globals: ^17.15.1
   husky: '^9.1.7'
   onchange: '^7.1.0'
   prettier: '^3.10.1'
@@ -72,10 +72,10 @@ catalog:
   rimraf: '^6.1.4'
   size-limit: '^14.3.0'
   tslib: '^2.9.1'
-  tsx: '^4.23.15'
+  tsx: ^4.23.18
   typescript: '6.0.3'
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
-  vite-plus: 1.10.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
+  vite-plus: 1.12.0
   vitest: 5.1.2
   zx: '^8.8.5'
 
@@ -100,22 +100,22 @@ catalog:
   '@tailwindcss/vite': '^4.3.5'
   '@tanstack/devtools-vite': latest
   '@tanstack/react-devtools': latest
-  '@tanstack/react-pacer': '^0.24.1'
-  '@tanstack/react-router': ^1.171.0
+  '@tanstack/react-pacer': ^0.25.0
+  '@tanstack/react-router': ^1.172.1
   '@tanstack/react-router-devtools': latest
-  '@tanstack/react-start': ^1.170.1
+  '@tanstack/react-start': ^1.170.3
   '@tanstack/router-cli': ^1.168.1
   '@tanstack/solid-router': 1.170.43
   '@tanstack/solid-router-devtools': 1.167.4
   '@tanstack/solid-start': 1.170.0
-  '@vitejs/plugin-react': ^6.3.1
+  '@vitejs/plugin-react': ^6.4.0
   class-variance-authority: '^0.7.1'
   clsx: '^2.1.1'
   cn: '^0.5.2'
   jsdom: '^31.0.1'
   lucide-react: ^1.86.0
   lucide-solid: ^1.86.0
-  nitro: '^3.0.261103-rc'
+  nitro: ^3.0.26123000
   react: '^19.3.1'
   react-dom: '^19.3.1'
   react-virtuoso: '^4.18.24'

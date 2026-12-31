@@ -25,9 +25,7 @@ export const counterMachine = createMachine(
       RESET: 'undefined',
     }),
   },
-);
-
-counterMachine.addOptions(({ assign }) => ({
+).provide(({ assign }) => ({
   actions: {
     increment: assign('count', ({ context }) => (context?.count ?? 0) + 1),
     decrement: assign('count', ({ context }) => (context?.count ?? 0) - 1),

@@ -1,20 +1,15 @@
+import { defineConfig as pack } from '@bemedev/dev-utils/pack';
 import { defineConfig } from 'vite-plus';
 
 export default defineConfig({
-  pack: {
-    entry: ['src/**/*.ts'],
-    format: ['esm'],
-    outDir: 'lib',
+  pack: pack({
     root: 'src',
-    unbundle: true,
     sourcemap: true,
     dts: true,
     clean: true,
-    fixedExtension: false,
     nodeProtocol: 'strip',
-    platform: 'node',
 
-    ignored: [
+    excludesTS: [
       'src/**/__tests__/**',
       'src/**/*.test.ts',
       'src/**/*.test-d.ts',
@@ -22,7 +17,7 @@ export default defineConfig({
       'src/**/fixtures.ts',
       'src/fixtures/**/*.ts',
     ],
-  },
+  }),
 
   run: {
     tasks: {
