@@ -47,6 +47,36 @@ Produce at least these files (split further only if the repo is large):
 7. List source files under each package/app `src/` and note entry points
    (`main`, `types`, `exports`, `src/index.ts`).
 
+## Helper scripts
+
+Dependency-free Node scripts live in `scripts/` next to this file. Run them with
+plain `node` from the repository root:
+
+```bash
+# 1. Inventory the repo (JSON to stdout, or write/save it)
+node .agents/skills/rag/scripts/scan.mjs --out /tmp/rag-inventory.json
+node .agents/skills/rag/scripts/scan.mjs --md
+
+# 2. Scaffold empty rag/ templates (keeps existing files unless --force)
+node .agents/skills/rag/scripts/scaffold.mjs
+node .agents/skills/rag/scripts/scaffold.mjs --force
+
+# 3. Validate the generated rag/ docs
+node .agents/skills/rag/scripts/validate.mjs
+```
+
+- `scan.mjs [--root <dir>] [--out <file>] [--md]` — reads
+  `pnpm-workspace.yaml` (workspace globs + catalog), expands workspace members,
+  reads each `package.json`, classifies dependencies (`catalog` / `workspace` /
+  `version`), lists `src/` files, dot-folders, root files, TODO placeholders and
+  catalog/workspace mismatches. Use its JSON or `--md` output as the source of
+  truth before writing prose.
+- `scaffold.mjs [--root <dir>] [--force]` — creates `rag/` with the six required
+  files filled with section headings and `<!-- TODO: -->` markers.
+- `validate.mjs [--root <dir>]` — checks required files exist and are non-empty,
+  relative links resolve, code fences are balanced, and reports leftover TODOs
+  as warnings; exits non-zero on errors.
+
 ## Writing rules
 
 - Describe only what exists in the repository. Do not invent files, scripts or
