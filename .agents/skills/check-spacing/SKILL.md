@@ -1,7 +1,6 @@
 ---
 name: check-spacing
-description:
-  Detect and report blank-line spacing violations between consecutive test() calls in
+description: Detect and report blank-line spacing violations between consecutive test() calls in
   test files. Use when checking or enforcing spacing conventions in *.test.ts files.
 ---
 
@@ -44,7 +43,7 @@ VIOLATION L12→L15: gap=2 expected=1 (multi → single)
 
 Run this after editing or reorganising any `*.test.ts` file to ensure blank-line
 spacing between tests conforms to the project conventions (see
-`.agents/instructions/organize-tests.instructions.md` § 3).
+`.github/instructions/organize-tests.instructions.md` § 3).
 
 Fix every reported violation, then re-run until the output is
 `No spacing violations found.`

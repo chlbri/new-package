@@ -331,3 +331,30 @@ show the package-manager dependency graph.
   and include its output when asking for help.
 
 <!--VITE PLUS END-->
+
+## Package Installation
+
+Every third-party dependency must be installed with the `catalog:` specifier, not
+with an inline version. Declare or update the version once in the `catalog:`
+section of `pnpm-workspace.yaml`, then reference it as `"catalog:"` inside the
+nested `package.json`:
+
+```json
+{
+  "devDependencies": {
+    "typescript": "catalog:"
+  }
+}
+```
+
+Rules:
+
+- Never hard-code a third-party version in any package `package.json`; add it to
+  `catalog:` in `pnpm-workspace.yaml` and use `"catalog:"` instead.
+- Local workspace packages use `"workspace:^"` (see
+  `packages/__tests__/project1`).
+- `pnpm-workspace.yaml` is the single source of truth for dependency versions,
+  `catalog:`, `overrides` and workspace settings; check it before installing or
+  upgrading any package.
+- `typescript` is pinned via the `overrides` entry `"typescript": "catalog:"`
+  and excluded from bulk updates.

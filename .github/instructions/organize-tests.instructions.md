@@ -3,6 +3,10 @@
 
 # Test Organisation Instructions
 
+**Quotes:** string literals use single quotes (`'...'`) by default (`singleQuote: true`
+in `vite.config.ts`). Use double quotes only when the string itself contains a single
+quote.
+
 ## 1. Split tests as granularly as possible
 
 Not only every `expect` call, but also every **distinct action** should live in its
@@ -63,8 +67,7 @@ describe('#02 => with a sync callback', () => {
     scheduler.start(counter.task);
   });
 
-  test('#02 => status is "available"', () =>
-    expect(scheduler.status).toBe('available'));
+  test('#02 => status is "available"', () => expect(scheduler.status).toBe('available'));
   test('#03 => counter.count is 1', () => expect(counter.count).toBe(1));
   test('#04 => performeds is 1', () => expect(scheduler.performeds).toBe(1));
 
@@ -73,8 +76,7 @@ describe('#02 => with a sync callback', () => {
       scheduler.start(counter.task);
     });
 
-    test('#02 => status remains "available"', () =>
-      expect(scheduler.status).toBe('available'));
+    test('#02 => status remains "available"', () => expect(scheduler.status).toBe('available'));
     test('#03 => counter.count is still 1', () => expect(counter.count).toBe(1));
     test('#04 => performeds is still 1', () => expect(scheduler.performeds).toBe(1));
   });
@@ -284,8 +286,7 @@ describe('#01 => createScheduler', () => {
     test('#02 => is defined', () => expect(scheduler).toBeDefined());
   });
 
-  test('#02 => initial status is "idle"', () =>
-    expect(scheduler.status).toBe('idle'));
+  test('#02 => initial status is "idle"', () => expect(scheduler.status).toBe('idle'));
   test('#03 => initial performeds is 0', () => expect(scheduler.performeds).toBe(0));
 });
 ```
@@ -352,11 +353,11 @@ Use these scripts to audit a test file before and after editing.
 
 ### 8.1 Measure inline length of every test candidate
 
-Populate the `tests` list in `.github/skills/analyze_tests/analyze_tests.py` with the
+Populate the `tests` list in `.agents/skills/analyze-tests/analyze_tests.py` with the
 candidate inline forms, then run:
 
 ```bash
-python3 .github/skills/analyze_tests/analyze_tests.py
+python3 .agents/skills/analyze-tests/analyze_tests.py
 ```
 
 | Mark     | Format to use                                                          |
@@ -367,7 +368,7 @@ python3 .github/skills/analyze_tests/analyze_tests.py
 ### 8.2 Detect spacing violations automatically
 
 ```bash
-node .github/skills/check_spacing/check_spacing.mjs <path/to/file.test.ts>
+node .agents/skills/check-spacing/check_spacing.mjs <path/to/file.test.ts>
 ```
 
 Fix every reported violation, then re-run until the output is

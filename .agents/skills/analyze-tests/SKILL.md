@@ -1,7 +1,6 @@
 ---
 name: analyze-tests
-description:
-  Measure the inline length of `test()` candidates to decide whether each should be
+description: Measure the inline length of `test()` candidates to decide whether each should be
   formatted as a **single-line** or **multi-line** test. Use when determining the
   correct format for new or refactored `test()` calls in `*.test.ts` files.
 ---
@@ -46,4 +45,4 @@ A test is `SINGLE` when `len(indent + inline_form) <= 75`.
 
 Run this before editing a test file whenever you need to determine the correct format
 for new or refactored `test()` calls (see
-`.agents/instructions/organize-tests.instructions.md` § 3).
+`.github/instructions/organize-tests.instructions.md` § 3).
